@@ -5,13 +5,13 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#fafbff;color:#121d39;font:17px/1.62 Arial,sans-serif}main,nav{width:min(1060px,91%);margin:auto}nav,.row,.links{display:flex;align-items:center;gap:24px}nav{height:74px;border-bottom:1px solid #d8dfea;font-size:15px}a{color:inherit;text-decoration:none}nav a:hover{color:#374ede}nav strong{margin-right:auto;font-size:24px;letter-spacing:-1px}strong i{display:inline-block;width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 66% 35%,#ffb552,#fa6559 18%,#685bf5 46%,#1939da 68%);vertical-align:-2px;margin-right:9px}
 header{text-align:center;padding:48px 0 38px}h1,h2,p{margin:0}h1{font-size:clamp(32px,4.2vw,55px);letter-spacing:-.048em;line-height:1.1;text-wrap:balance;margin:14px auto 22px}em{color:#3e50d8;font-style:normal}.tag,output{font:600 14px monospace;letter-spacing:.1em;color:#4153cd}.names{display:flex;gap:4px 19px;justify-content:center;flex-wrap:wrap;font-weight:600}.names span{white-space:nowrap}p{color:#44516a}.links{justify-content:center;gap:10px;flex-wrap:wrap;margin-top:24px}button,.links a,.soon{font:600 15px Arial;padding:12px 20px;border:1px solid #d5dbe9;border-radius:30px;background:white;color:inherit}button,.links a{cursor:pointer}.links a:first-child,button[aria-pressed=true]{background:#192546;color:white;border-color:#192546}.links a:hover,button:hover{border-color:#5361eb;box-shadow:0 3px 12px #15298c1a}.soon{color:#5a6377;background:transparent}
-article{border:1px solid #d8dfea;border-radius:22px;padding:24px;background:white;box-shadow:0 13px 50px #2438950b}.row{justify-content:space-between;gap:12px;flex-wrap:wrap}.tabs{display:flex;gap:6px;flex-wrap:wrap}#instruction{flex:1 1 300px}@media(max-width:520px){.tabs{display:grid;grid-template-columns:repeat(3,1fr);width:100%}}.tabs button{padding:9px 15px;font-size:14px}.frames{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:19px 0 12px}canvas{width:100%;display:block;border-radius:10px}figure{margin:0}figcaption{font-size:15px;font-weight:bold;margin-top:10px;text-align:center}.controls{flex-wrap:nowrap}input{flex:1;min-width:50px;accent-color:#4052dd;cursor:pointer}output{letter-spacing:0;min-width:78px}section{padding:54px 0;border-bottom:1px solid #d8dfea;max-width:900px;margin:auto}h2{font:normal 38px Georgia;letter-spacing:-1px;margin-bottom:18px}img{width:100%;margin-top:26px}table{width:100%;border-collapse:collapse;text-align:right;margin:22px 0}th,td{padding:13px 7px;border-bottom:1px solid #d8dfea}th:first-child{text-align:left}tr:last-child td{color:#3448d5;font-weight:bold}pre{background:#17213a;color:white;padding:24px;border-radius:13px;white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.65 monospace}footer{text-align:center;padding:38px;color:#485470}details{margin-top:24px}summary{cursor:pointer;font-weight:bold;color:#364bcc}details p{margin-top:12px}
+article{border:1px solid #d8dfea;border-radius:22px;padding:24px;background:white;box-shadow:0 13px 50px #2438950b}.row{justify-content:space-between;gap:12px;flex-wrap:wrap}.tabs{display:flex;gap:6px;flex-wrap:wrap}#instruction{flex:1 1 300px}@media(max-width:520px){.tabs{display:grid;grid-template-columns:repeat(2,1fr);width:100%}}.tabs button{padding:9px 15px;font-size:14px}.frames{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:19px 0 12px}canvas{width:100%;display:block;border-radius:10px}figure{margin:0}figcaption{font-size:15px;font-weight:bold;margin-top:10px;text-align:center}.controls{flex-wrap:nowrap}input{flex:1;min-width:50px;accent-color:#4052dd;cursor:pointer}output{letter-spacing:0;min-width:78px}section{padding:54px 0;border-bottom:1px solid #d8dfea;max-width:900px;margin:auto}h2{font:normal 38px Georgia;letter-spacing:-1px;margin-bottom:18px}img{width:100%;margin-top:26px}table{width:100%;border-collapse:collapse;text-align:right;margin:22px 0}th,td{padding:13px 7px;border-bottom:1px solid #d8dfea}th:first-child{text-align:left}tr:last-child td{color:#3448d5;font-weight:bold}pre{background:#17213a;color:white;padding:24px;border-radius:13px;white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.65 monospace}footer{text-align:center;padding:38px;color:#485470}details{margin-top:24px}summary{cursor:pointer;font-weight:bold;color:#364bcc}details p{margin-top:12px}
 @media(max-width:680px){nav{gap:12px;font-size:14px}nav strong{font-size:19px}header{padding:30px 0}.names{font-size:15px}article{padding:13px}.frames{gap:5px}figcaption{font-size:13px}.links a,.soon{padding:10px 12px;font-size:14px}table{font-size:14px}.tabs button{padding:8px 10px}h2{font-size:31px}.row b{font-size:16px}section{padding:32px 0}}
 article .tabs{display:flex;gap:6px;justify-content:center;border-bottom:1px solid #e4e8f3;padding-bottom:16px}
 .task-row{margin:15px 0 0}.views{display:flex;border:1px solid #d8dfea;border-radius:20px;padding:3px;gap:2px}
 .views button{font-size:13px;padding:6px 13px;border:none}.views button[aria-pressed=true]{color:#3043c7;background:#e9edff}
 .frames{margin-top:14px}canvas{aspect-ratio:1;width:100%;height:auto}.controls button{min-width:80px}
-@media(max-width:760px){article .tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.tabs button{font-size:12px;padding:8px 2px}.views button{padding:6px 10px}.task-row{gap:7px}.task-row b{flex-basis:100%}figcaption{font-size:12px;line-height:1.25}.controls{gap:8px}.controls button{padding:10px;min-width:68px}output{min-width:60px;font-size:13px}}
+@media(max-width:760px){article .tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.tabs button{font-size:12px;padding:8px 2px}.views button{padding:6px 10px}.task-row{gap:7px}.task-row b{flex-basis:100%}figcaption{font-size:12px;line-height:1.25}.controls{gap:8px}.controls button{padding:10px;min-width:68px}output{min-width:60px;font-size:13px}}
 </style>
 <nav><strong><i></i>DIVA</strong><a href="#method">Method</a><a href="#results">Results</a><a href="#cite">Citation</a></nav>
 <main><header><div class="tag">AAAI 2027</div>
@@ -19,7 +19,7 @@ article .tabs{display:flex;gap:6px;justify-content:center;border-bottom:1px soli
 <div class="names"><span>Kaixi Feng</span><span>Guoheng Sun</span><span>Ziyao Wang</span><span>Yexiao He</span><span>Zheyu Shen</span><span>Ang Li</span></div><p>University of Maryland, College Park</p>
 <div class="links"><a href="https://arxiv.org/pdf/2610.09144">Paper PDF</a><a href="https://arxiv.org/abs/2610.09144">arXiv</a><a href="https://github.com/Kaixi66/DIVA">Code</a></div></header>
 <article aria-label="Interactive trajectories">
-<div class="tabs" role="group" aria-label="Task"><button>Moka pot</button><button>Cup stacking</button><button>Microwave</button><button>Bowl to plate</button><button>Bowl to drawer</button><button>Blue cube</button></div>
+<div class="tabs" role="group" aria-label="Task"><button>Moka pot</button><button>Cup stacking</button><button>Microwave</button><button>Bowl to drawer</button></div>
 <div class="row task-row"><b id="instruction"></b><div class="views" role="group" aria-label="Camera"><button aria-pressed="true">Front</button><button aria-pressed="false">Wrist</button></div></div>
 <div class="frames"><figure><canvas aria-label="Original camera frame"></canvas><figcaption>Observation</figcaption></figure><figure><canvas aria-label="Patch relevance heatmap"></canvas><figcaption>Input relevance</figcaption></figure><figure><canvas aria-label="Visualized latent attenuation"></canvas><figcaption>Latent attenuation</figcaption></figure></div>
 <div class="row controls"><button id="play">Play</button><input type="range" aria-label="Trajectory frame" min="0" max="30" value="0"><output></output></div></article>
@@ -143,31 +143,6 @@ const tasks = [
   "wrist_1": false
  },
  {
-  "key": "retrieve",
-  "name": "Bowl to plate",
-  "title": "Pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate.",
-  "steps": [
-   0,
-   1,
-   2,
-   3,
-   4,
-   5,
-   6,
-   7,
-   8,
-   9,
-   10,
-   11,
-   12,
-   13,
-   14,
-   15
-  ],
-  "primary": false,
-  "wrist_1": false
- },
- {
   "key": "drawer",
   "name": "Bowl to drawer",
   "title": "Put the black bowl in the bottom drawer of the cabinet and close it.",
@@ -200,22 +175,6 @@ const tasks = [
    25,
    26,
    27
-  ],
-  "primary": false,
-  "wrist_1": false
- },
- {
-  "key": "cube",
-  "name": "Blue cube",
-  "title": "Put the blue cube into the plastic cup.",
-  "steps": [
-   0,
-   3,
-   6,
-   9,
-   12,
-   15,
-   18
   ],
   "primary": false,
   "wrist_1": false
