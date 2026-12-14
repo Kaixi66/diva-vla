@@ -13,7 +13,7 @@ article{border:1px solid #d8dfea;border-radius:22px;padding:24px;background:whit
 <h1><em>DIVA:</em> Dual-Space Intent-Aware Visual Attenuation for Vision-Language-Action Policies</h1>
 <div class="names"><span>Kaixi Feng</span><span>Guoheng Sun</span><span>Ziyao Wang</span><span>Yexiao He</span><span>Zheyu Shen</span><span>Ang Li</span></div><p>University of Maryland, College Park</p>
 <div class="links"><a href="https://arxiv.org/pdf/2610.09144">Paper PDF</a><a href="https://arxiv.org/abs/2610.09144">arXiv</a><span class="soon">Code · Coming soon</span></div></header>
-<article aria-label="Interactive trajectories"><div class="row"><b id="instruction"></b><div class="tabs"><button>LIBERO</button><button>Cup stacking</button><button>Buttons</button></div></div>
+<article aria-label="Interactive trajectories"><div class="row"><b id="instruction"></b><div class="tabs"><button>LIBERO</button><button>Cup stacking</button><button>Microwave</button></div></div>
 <div class="frames"><figure><canvas aria-label="Original camera frame"></canvas><figcaption>Observation</figcaption></figure><figure><canvas aria-label="Patch relevance heatmap"></canvas><figcaption>Input relevance</figcaption></figure><figure><canvas aria-label="Visualized latent attenuation"></canvas><figcaption>Latent attenuation</figcaption></figure></div>
 <div class="row controls"><button id="play">Play</button><input type="range" aria-label="Trajectory frame" min="0" max="7" value="0"><output></output></div></article>
 <section id="method"><h2>What should the robot focus on?</h2><p>A stove and a moka pot matter at different moments in the same instruction. Use the slider to follow the robot’s progress. Warm colors mark patches with higher relevance. In the latent view, lighter patches show where DIVA weakens visual signals inside the policy.</p><br>
@@ -32,9 +32,9 @@ article{border:1px solid #d8dfea;border-radius:22px;padding:24px;background:whit
 }</pre></section><footer>DIVA · University of Maryland, College Park</footer></main>
 <script>
 const q=s=>document.querySelector(s),tabs=document.querySelectorAll('.tabs button'),slider=q('input'),play=q('#play');
-const tasks=[['Turn on the stove and put the moka pot on it.',150,74,232,[0,4,9,13,17,21,26,30]],['Stack the instructed cups.',150,858,232,[24,30,33,39,45,51,54,60]],['Press the colored buttons in order.',150,1641,232,[228,231,234,237,240,243,246,249]]];
+const tasks=[['Turn on the stove and put the moka pot on it.',150,74,232,[0,4,9,13,17,21,26,30]],['Stack the instructed cups.',150,858,232,[24,30,33,39,45,51,54,60]],['Put the yellow-and-white mug in the microwave and close it.',150,858,232,[0,4,9,13,17,21,26,30]]];
 let current=0,timer;const imgs=['sim.jpg','robot.jpg'].map(src=>{let a=new Image();a.onload=draw;a.src=src;return a});
-function draw(){let [,x,y,d,steps]=tasks[current],i=+slider.value,img=imgs[+!!current];q('output').textContent='Step '+steps[i];if(!img.naturalWidth)return;document.querySelectorAll('canvas').forEach((c,j)=>{c.width=c.height=220;c.getContext('2d').drawImage(img,x+i*d+2,y+j*d+2,220,220,0,0,220,220)})}
+function draw(){let [,x,y,d,steps]=tasks[current],i=+slider.value,img=imgs[current===1?1:0];q('output').textContent='Step '+steps[i];if(!img.naturalWidth)return;document.querySelectorAll('canvas').forEach((c,j)=>{c.width=c.height=220;c.getContext('2d').drawImage(img,x+i*d+2,y+j*d+2,220,220,0,0,220,220)})}
 function stop(){clearInterval(timer);timer=null;play.textContent='Play'}
 function select(i){stop();current=i;slider.value=0;tabs.forEach((b,k)=>b.setAttribute('aria-pressed',k===i));q('#instruction').textContent=tasks[i][0];draw()}
 tabs.forEach((b,i)=>b.onclick=()=>select(i));select(0);slider.oninput=()=>{stop();draw()};play.onclick=()=>{if(timer)return stop();play.textContent='Pause';timer=setInterval(()=>{slider.value=(+slider.value+1)%8;draw()},800)};
